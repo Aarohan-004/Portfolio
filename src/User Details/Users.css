@@ -1,0 +1,15 @@
+.card-img-top {
+  height: 200px;
+}
+ul {
+  color: rgb(62, 82, 83);
+}
+.personal-details {
+  height: 400px;
+}
+.family-details {
+  height: 270px;
+}
+.company-details {
+  height: 120px;
+}
